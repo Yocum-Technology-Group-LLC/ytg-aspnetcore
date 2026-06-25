@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net10.0</TargetFrameworks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <PropertyGroup>
+   <Version>10.0.0.0</Version>
+    <FileVersion>10.0.0.0</FileVersion>
+    <Authors>Yocum Technology Group</Authors>
+    <Company>Yocum Technology Group</Company>
+    <Product>Ytg.AspNetCore</Product>
+    <Title>Ytg.AspNetCore</Title>
+    <Description></Description>
+    <Copyright>Copyright © 2026 Yocum Technology Group LLC</Copyright>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageId>Ytg.AspNetCore</PackageId>
+    <PackageVersion>10.0.0</PackageVersion>
+    <PackageTitle>YTG ASP.NET Core library</PackageTitle>
+    <PackageAuthors>Yocum Technology Group</PackageAuthors>
+    <PackageOwners>Yocum Technology Group</PackageOwners>
+    <PackageProjectUrl>https://dev.azure.com/ytg-dev/Ytg.AspNetCore</PackageProjectUrl>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <PackageDescription>Common library for all YTG ASP.NET Core functionality.</PackageDescription>
+    <PackageReleaseNotes>Upgraded to .NET 10 and CSLA 10.</PackageReleaseNotes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Csla" Version="10.1.0" />
+    <PackageReference Include="Microsoft.ApplicationInsights.AspNetCore" Version="3.1.0" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.0" />
+    <PackageReference Include="Ytg.Framework" Version="10.0.0" />
+  </ItemGroup>
+  
+</Project>
